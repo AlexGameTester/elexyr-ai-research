@@ -1,0 +1,80 @@
+{
+  "backend": "multi_agent",
+  "rounds": [
+    {
+      "answers_question": true,
+      "score": 85,
+      "summary": "The draft answers both how coupler flux controls interactions between hardware-fixed transmons and why the authors choose particular circuits, with the strongest explanation for the double-transmon coupler at large qubit detuning. The reported two-qubit CZ result is supported by experiment, and the three-qubit comparison is numerical. The hardware and pulse distinctions are present but need one explicit clarification.",
+      "gaps": [
+        "Nonblocking. For [6], explicitly say that the flux-tunable data qubits are held at their chosen DC biases while the coupler alone receives the fast CZ flux pulse. A dedicated DC bias establishes hardware tunability, while the pulse allocation establishes how the gate operates. [Marxer et al., Appendix D](https://arxiv.org/html/2208.09460)",
+        "Nonblocking. Explain the single-transmon design rationale in one sentence by connecting low idle ZZ and nearby high-ZZ settings to the ability to suppress conditional phase at idle and accumulate it during CZ. The draft already makes the rationale explicit for the floating and double-transmon couplers. [Fors et al.](https://arxiv.org/abs/2408.15402)"
+      ],
+      "comments": [
+        {
+          "severity": "The pair experiment reports … The comparative result … [3, 2].",
+          "issue": "The numbers are accurate, but the paired citation blurs which paper supports the measured CZ performance and which supports the comparative claim. The three-qubit result is conditional on the circuit parameters studied.",
+          "fix": "Cite [3] immediately after the measured 99.90 ± 0.01% at 48 ns and residual ZZ magnitude of 6.3 kHz. Cite [2] alone for the three-qubit comparison without decoherence and name the outcomes compared, residual interactions and gate accuracy. [Li et al.](https://arxiv.org/html/2402.18926) [Kubo et al.](https://arxiv.org/html/2402.05361)"
+        },
+        {
+          "severity": "At idle, interference can reduce the effective XY coupling strength.",
+          "issue": "The glossary term is used correctly. The unspecified interference leaves the implementation less concrete than the question calls for.",
+          "fix": "Identify the interfering contributions in the single-transmon example as direct exchange and coupler-mediated exchange. Keep the existing distinction between effective XY coupling strength and static ZZ. [Smirnov et al., Eq. 2](https://arxiv.org/pdf/2509.04965)"
+        },
+        {
+          "severity": "A separate proposal couples fixed-frequency qubits longitudinally to an always-on LC-resonator network.",
+          "issue": "The sentence gives the rationale for frequency reuse and local gates. Its placement alongside the flux-tunable schemes can obscure that the microwave drives activate a gate while the circuit couplings remain always on.",
+          "fix": "Make the role of [19] explicit as an alternative for obtaining selectable entangling operations with fixed-frequency qubits. [Richer and DiVincenzo](https://arxiv.org/html/1511.06138)"
+        }
+      ],
+      "pass": true,
+      "round": 1,
+      "reviewed": "related_work.draft.md",
+      "revision_addressed": [
+        "Identified flux through the single-transmon coupler’s SQUID as the control and explained how it shifts the coupler mode.",
+        "Named direct qubit–qubit exchange and coupler-mediated exchange as the competing contributions to idle XY coupling strength, and distinguished XY exchange from static ZZ.",
+        "Connected the low-ZZ and nearby strong-ZZ settings in [8] to suppressing conditional phase at idle and accumulating it during CZ.",
+        "Cited [3] directly after the measured fidelity, gate duration, and residual idle ZZ magnitude. Cited [2] alone for the three-qubit simulation and specified the compared outcomes, circuit parameters, and omission of decoherence.",
+        "Identified [15] as a simulation with flux-tunable data transmons held at fixed biases during a coupler-only CZ, and limited its idle ZZ result to the designed circuit and dispersively detuned parameter regime.",
+        "Clarified that [6] holds both flux-tunable data qubits at their chosen DC biases while only the coupler receives the fast CZ flux pulse.",
+        "Presented [19] as a separate way to select an entangling operation with fixed-frequency qubits and clarified that microwave drives select the gate while the circuit couplings remain always on."
+      ]
+    },
+    {
+      "answers_question": true,
+      "score": 93,
+      "summary": "The draft explains how flux-tunable couplers control interactions between fixed-frequency data qubits and why the double-transmon design was chosen for highly detuned pairs. It distinguishes idle XY exchange from static ZZ, measured performance from simulation, and hardware-fixed qubits from flux-tunable qubits that are either held at a DC bias or pulsed during the gate. The longitudinal-network proposal also distinguishes always-on circuit couplings from a drive-selected entangling interaction.",
+      "gaps": [],
+      "comments": [
+        {
+          "severity": "Minor",
+          "issue": "The opening can read as if every fixed-frequency architecture uses a flux-tunable coupler. The final paragraph describes a proposal with always-on circuit couplings and microwave-activated gates. [Richer and DiVincenzo](https://arxiv.org/abs/1511.06138)",
+          "fix": "Open with 'A common implementation uses a flux-tunable coupler between fixed-frequency data transmons.'"
+        },
+        {
+          "severity": "Minor",
+          "issue": "The phrase 'three types of low-ZZ regimes and nearby settings with strong ZZ' can imply that all three types offer practical idle points for CZ. Reference [8] identifies a narrow regime where strong hybridization with excited coupler states makes the zero-ZZ points unlikely to be useful and creates a leakage risk during the pulse. [Consani et al.](https://arxiv.org/html/2408.15402#S6.SS2)",
+          "fix": "Say the model maps weak-ZZ idle candidates and strong-ZZ settings for fast CZ, and qualify the narrow zero-ZZ regime if retaining the three-way classification."
+        },
+        {
+          "severity": "Minor",
+          "issue": "The double-transmon paragraph leaves the experimental pulse allocation implicit. Reference [3] explicitly identifies the dedicated fast CZ flux line on the coupler loop and documents shifts in the dressed qubit frequencies during the gate. [Li et al.](https://journals.aps.org/prx/pdf/10.1103/PhysRevX.14.041050)",
+          "fix": "State explicitly that only the coupler receives the fast CZ flux pulse, and retain the distinction between fixed-frequency hardware and coupler-induced dressing."
+        },
+        {
+          "severity": "Minor",
+          "issue": "The coupler-only claim in [6] is supported by the CZ procedure and Appendix D. The prose gives the layout rationale but omits the authors’ stated bias trade-off between a fast CZ and weak drive crosstalk. The verb 'leaves' also disagrees with 'two waveguides.' [Marx et al.](https://arxiv.org/abs/2208.09460)",
+          "fix": "Use 'leave room' and, if space permits, add that the authors chose the qubit DC biases to balance gate speed against drive crosstalk."
+        }
+      ],
+      "pass": true,
+      "round": 2,
+      "reviewed": "revised Related Work",
+      "revision_addressed": [
+        "Qualified the opening to describe a common implementation.",
+        "Distinguished weak-ZZ idle candidates from narrow hybridizing regions that can cause leakage if traversed during CZ.",
+        "Stated that the fast DTC CZ flux pulse acts on the coupler loop only.",
+        "Fixed waveguide verb agreement and added the bias trade-off between gate speed and drive crosstalk."
+      ]
+    }
+  ]
+}

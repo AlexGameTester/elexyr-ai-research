@@ -1,0 +1,262 @@
+{
+  "worker_id": "w04",
+  "question": "How is tunable coupling implemented in superconducting processor architectures with fixed-frequency qubits, and how do the authors justify their choice of coupling scheme?",
+  "findings": [
+    {
+      "paper_number": 7,
+      "paper_title": "ZZ Freedom in Two-Qubit Gates",
+      "paper_url": "https://doi.org/10.1103/physrevapplied.15.064074",
+      "scope": "adjacent",
+      "evidence_level": "analytical and numerical theory with comparisons to previously published experimental data",
+      "source_url": "https://arxiv.org/pdf/2009.00485",
+      "source_location": "Sections II–IV, Figs. 1 and 3, Table I",
+      "answer": "The paper does not demonstrate a switchable hardware coupler for fixed-frequency data qubits. The authors propose controlling parasitic ZZ with a cross-resonance-style microwave drive because eliminating all static ZZ across a processor can be difficult.",
+      "solution_summary": "The model includes direct capacitive and bus-mediated coupling. A capacitively shunted flux qubit paired with a transmon can achieve zero static ZZ at finite XY coupling strength through opposite-sign anharmonicities. At suitable drive amplitudes and circuit parameters, drive-induced ZZ can cancel static ZZ in transmon–transmon and hybrid pairs.",
+      "quotes": [
+        {
+          "text": "microwave pulse produces additional ZZ component",
+          "why": "Identifies the drive-controlled term.",
+          "source_location": "Section I"
+        },
+        {
+          "text": "non-zero J interaction",
+          "why": "Shows that static ZZ cancellation can coexist with finite XY coupling strength.",
+          "source_location": "Section III, CSFQ–Transmon pair"
+        }
+      ]
+    },
+    {
+      "paper_number": 21,
+      "paper_title": "Double-Transmon Coupler: Fast Two-Qubit Gate with No Residual Coupling for Highly Detuned Superconducting Qubits",
+      "paper_url": "https://doi.org/10.1103/physrevapplied.18.034038",
+      "scope": "direct",
+      "evidence_level": "circuit proposal and numerical simulation",
+      "source_url": "https://arxiv.org/pdf/2203.11451",
+      "source_location": "Abstract, Sections II–V, Figs. 1–3 and Appendix A",
+      "answer": "Goto proposes biasing a common Josephson-junction loop joining two coupler transmons at a zero of idle ZZ and pulsing its flux to generate CZ between fixed-frequency data transmons. He motivates the double-transmon coupler by the difficulty of canceling residual ZZ with the conventional single-transmon coupler outside the straddling regime and by the value of large detuning for reducing frequency crowding and crosstalk.",
+      "solution_summary": "An additional junction connects the two coupler transmons. An adiabatic flux excursion raises and lowers ZZ, yielding a simulated 24 ns CZ with average fidelity above 99.99% for 0.7 GHz data-qubit detuning. The dressed qubit frequencies shift slightly with coupler flux.",
+      "quotes": [
+        {
+          "text": "adiabatically increased and then decreased by controlling the external flux",
+          "why": "Identifies how CZ is activated.",
+          "source_location": "Section IV, Fig. 3 discussion"
+        },
+        {
+          "text": "highly detuned fixed-frequency transmons",
+          "why": "Establishes the data-qubit regime.",
+          "source_location": "Abstract"
+        }
+      ]
+    },
+    {
+      "paper_number": 30,
+      "paper_title": "Quantum supremacy using a programmable superconducting processor",
+      "paper_url": "https://doi.org/10.1038/s41586-019-1666-5",
+      "scope": "adjacent",
+      "evidence_level": "processor experiment and explicit design rationale",
+      "source_url": "https://juser.fz-juelich.de/record/884794/files/Schluesseltech_210.pdf#page=67",
+      "source_location": "Author supplementary information, Sections I–III, reproduced in the Jülich lecture volume, PDF pages 67–68. Main article, Experimental procedure.",
+      "answer": "Sycamore does not implement its gates with fixed-frequency data qubits. It flux-tunes neighboring SQUID transmons into resonance for iSWAP-like gates and independently pulses the coupler. The authors chose the capacitive design for simpler layout and scaling and used the adjustable off point to permit smaller idle detunings and qubit-frequency excursions while retaining strong on-state coupling for fast gates.",
+      "solution_summary": "Nearest neighbors share a direct capacitive path and an opposing virtual path through a flux-tunable transmon. Adjusting the coupler frequency cancels the net XY coupling strength at an idle bias. The experiment turns on roughly 20 MHz in magnitude for a 12 ns interaction.",
+      "quotes": [
+        {
+          "text": "simpler to layout and scale",
+          "why": "Gives the stated reason for the capacitive topology.",
+          "source_location": "Author supplement, Section I"
+        },
+        {
+          "text": "net zero qubit-qubit coupling at a specific flux bias",
+          "why": "Identifies the cancellation point.",
+          "source_location": "Author supplement, Section II"
+        }
+      ]
+    },
+    {
+      "paper_number": 17,
+      "paper_title": "Fast Quantum Nondemolition Readout by Parametric Modulation of Longitudinal Qubit-Oscillator Interaction",
+      "paper_url": "https://doi.org/10.1103/physrevlett.115.203601",
+      "scope": "adjacent",
+      "evidence_level": "analytical circuit and readout proposal",
+      "source_url": "https://circuitqedsherbrooke.ca/wp-content/uploads/2024/07/71_longitudinalreadout.pdf",
+      "source_location": "Abstract, Longitudinal parametric readout, Circuit QED implementation (Fig. 3), Multiqubit architecture",
+      "answer": "The proposal modulates longitudinal coupling for readout and does not give a tunable interqubit coupler for fixed-frequency data qubits. The example uses flux modulation of a transmon loop, which also changes the qubit frequency slightly. The proposed multiqubit layout assigns logical operations to a separate transverse bus.",
+      "solution_summary": "Modulation at the readout resonator frequency produces a qubit-state-dependent displacement. The authors favor longitudinal coupling for rapid separation of the readout pointer states and ideal quantum nondemolition measurement.",
+      "quotes": [
+        {
+          "text": "modulating the longitudinal coupling at the cavity frequency",
+          "why": "Identifies the readout control.",
+          "source_location": "Abstract"
+        },
+        {
+          "text": "via the bus resonator",
+          "why": "Identifies the path for logic.",
+          "source_location": "Multiqubit architecture"
+        }
+      ]
+    },
+    {
+      "paper_number": 45,
+      "paper_title": "Measurement-induced state transitions across the fluxonium qubit landscape",
+      "paper_url": "https://arxiv.org/abs/2604.08515",
+      "scope": "background",
+      "evidence_level": "theoretical parameter sweep and time-dependent readout simulations",
+      "source_url": "https://arxiv.org/abs/2604.08515",
+      "source_location": "Abstract",
+      "answer": "This study does not answer the coupling-architecture question. It analyzes fluxonium–resonator coupling for dispersive readout and does not choose an interqubit coupling scheme.",
+      "solution_summary": "The authors model multiphoton transitions out of the computational states across the fluxonium design space and find lighter fluxoniums less susceptible in simulation. They partly attribute the trend to a lower required qubit–readout coupling at a given dispersive shift.",
+      "quotes": [
+        {
+          "text": "a smaller requisite coupling for a given dispersive shift",
+          "why": "Identifies the readout tradeoff.",
+          "source_location": "Abstract"
+        }
+      ]
+    },
+    {
+      "paper_number": 47,
+      "paper_title": "Long-distance transmon coupler with CZ gate fidelity above $99.8\\%$",
+      "paper_url": "https://arxiv.org/abs/2208.09460",
+      "scope": "adjacent",
+      "evidence_level": "two-qubit device experiment with layout and coherence simulations",
+      "source_url": "https://arxiv.org/html/2208.09460",
+      "source_location": "Sections I–IV, Figs. 1–3, Appendix D and Table III. Published fidelity and duration corroborated by PRX Quantum 4, 010314.",
+      "answer": "Both data transmons are flux-tunable hardware held at chosen DC biases during the gate, with fast flux applied only to the floating transmon coupler. The authors chose two waveguide extenders to maintain useful coupling across millimeter-scale spacings, free space for individual readout resonators and Purcell filters, and reduce simulated non-neighbor coupling and control-line crosstalk.",
+      "solution_summary": "The extenders mediate direct qubit–qubit and qubit–coupler capacitive paths. Operating the coupler below the data-qubit frequencies allows a low-ZZ idle point and a pulse toward its sweet spot without crossing readout modes. The diabatic 33 ns CZ achieved 99.81 ± 0.02% average fidelity by interleaved randomized benchmarking at 1.96 mm spacing.",
+      "quotes": [
+        {
+          "text": "Both qubits used in the experiment are flux-tunable transmon qubits",
+          "why": "Establishes the hardware scope.",
+          "source_location": "Appendix D"
+        },
+        {
+          "text": "two waveguide extenders",
+          "why": "Identifies the geometric design choice.",
+          "source_location": "Section I"
+        }
+      ]
+    },
+    {
+      "paper_number": 18,
+      "paper_title": "Experimental Realization of a Protected Superconducting Circuit Derived from the 0 – π Qubit",
+      "paper_url": "https://doi.org/10.1103/prxquantum.2.010339",
+      "scope": "background",
+      "evidence_level": "single-device experiment",
+      "source_url": "https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.2.010339",
+      "source_location": "Abstract",
+      "answer": "This study does not answer the coupling-architecture question. It characterizes and controls one protected soft 0–π qubit.",
+      "solution_summary": "The authors use spectroscopy and a Raman protocol via a higher-lying charge-insensitive level to implement logical operations and measure relaxation and dephasing.",
+      "quotes": [
+        {
+          "text": "a higher-lying charge-insensitive energy level of the device",
+          "why": "Identifies the level used for single-qubit control.",
+          "source_location": "Abstract"
+        }
+      ]
+    },
+    {
+      "paper_number": 29,
+      "paper_title": "Realization of High-Fidelity CZ Gate Based on a Double-Transmon Coupler",
+      "paper_url": "https://doi.org/10.1103/physrevx.14.041050",
+      "scope": "direct",
+      "evidence_level": "two-qubit device experiment with circuit modeling and interleaved randomized benchmarking",
+      "source_url": "https://journals.aps.org/prx/pdf/10.1103/PhysRevX.14.041050",
+      "source_location": "Sections I–V, Figs. 1–5, Appendices C, D and I",
+      "answer": "Li et al. implement a double-transmon coupler between single-junction fixed-frequency data transmons detuned by 464 MHz. They tune the flux through the shared three-junction coupler loop to minimize idle ZZ and pulse it for CZ. They choose this scheme to combine low idle ZZ and a fast entangling gate at large detuning, where frequency crowding is easier to manage.",
+      "solution_summary": "The two coupler modes mediate flux-dependent ZZ. At idle the measured residual ZZ divided by 2π was −6.3 kHz. A 48 ns reinforcement-learning-optimized coupler pulse and local virtual Z corrections for shifts in the dressed qubit frequencies yielded a CZ fidelity of 99.90 ± 0.01% by Clifford interleaved randomized benchmarking over 12 h.",
+      "quotes": [
+        {
+          "text": "qubits contains only a single Josephson junction",
+          "why": "Establishes the data-qubit hardware configuration.",
+          "source_location": "Section IV, CZ pulse discussion"
+        },
+        {
+          "text": "minimum residual ZZ interaction",
+          "why": "Identifies the measured idle behavior.",
+          "source_location": "Section I"
+        }
+      ]
+    },
+    {
+      "paper_number": 24,
+      "paper_title": "Circuit design implementing longitudinal coupling: A scalable scheme for superconducting qubits",
+      "paper_url": "https://doi.org/10.1103/physrevb.93.134501",
+      "scope": "adjacent",
+      "evidence_level": "analytical circuit and architecture proposal",
+      "source_url": "https://juser.fz-juelich.de/record/824043/files/PhysRevB.93.134501.pdf?version=1",
+      "source_location": "Abstract, Sections III–VIII, Appendices B–C",
+      "answer": "The proposed fixed-frequency grid uses always-on longitudinal qubit–LC-resonator links and capacitive resonator–resonator links. Selective microwave sidebands activate an effective controlled-phase gate on neighboring qubits. The authors motivate the topology by strict locality and frequency reuse, with one qubit frequency sufficient for the grid.",
+      "solution_summary": "Circuit symmetry gives longitudinal coupling without varying qubit frequency. A sequence of three microwave-driven sideband transitions gives the proposed phase gate. Appendix B suggests replacing both coupling junctions by SQUIDs to tune or disable the local qubit–resonator interaction. The baseline gate uses the always-on links.",
+      "quotes": [
+        {
+          "text": "with a particular pattern of always-on interactions",
+          "why": "Establishes the baseline network design.",
+          "source_location": "Abstract"
+        },
+        {
+          "text": "two junctions would therefore lead to tunable coupling",
+          "why": "Identifies the optional SQUID variant at the qubit–resonator link.",
+          "source_location": "Appendix B"
+        }
+      ]
+    },
+    {
+      "paper_number": 36,
+      "paper_title": "Demonstrating a Continuous Set of Two-qubit Gates for Near-term Quantum Algorithms",
+      "paper_url": "https://doi.org/10.1103/physrevlett.125.120504",
+      "scope": "adjacent",
+      "evidence_level": "two-qubit gate experiments and cross-entropy benchmarking",
+      "source_url": "https://arxiv.org/pdf/2001.08343",
+      "source_location": "Abstract, Sections II–IV, Figs. 1–3",
+      "answer": "The demonstrated gmon gates use actively flux-tuned data qubits, so this is not a fixed-frequency implementation. Two flux pulses set the qubit detuning and a third controls the XY coupling strength. The authors favor independent coupling control because it permits idling nearer flux-insensitive points, reduces the qubit flux excursions needed for gates and supports stronger coupling for shorter gates.",
+      "solution_summary": "The experiment combines near-resonant iSWAP-like and conditional-phase gates into a continuous fSim family, with a possible threefold circuit-depth reduction versus standard decomposition. Cross-entropy benchmarking of 525 composite fSim gates gave a purity-limited average two-qubit Pauli error of 3.8 × 10⁻³ per fSim gate.",
+      "quotes": [
+        {
+          "text": "Two pulses control the qubit frequencies",
+          "why": "Shows active data-qubit flux control.",
+          "source_location": "Section II, Fig. 1 pulse discussion"
+        },
+        {
+          "text": "turn off the coupling at any detuning",
+          "why": "Supports the stated case for independent coupling control.",
+          "source_location": "Section II"
+        }
+      ]
+    },
+    {
+      "paper_number": 25,
+      "paper_title": "Benchmarking Coherent Errors in Controlled-Phase Gates due to Spectator Qubits",
+      "paper_url": "https://doi.org/10.1103/physrevapplied.14.024042",
+      "scope": "adjacent",
+      "evidence_level": "seven-qubit device experiment and analytical modeling",
+      "source_url": "https://arxiv.org/pdf/2005.05914",
+      "source_location": "Device description, pp. 2–3, Figs. 1–3 and process tomography",
+      "answer": "This study does not implement tunable hardware coupling with fixed-frequency data qubits. Its surface-code test device idles qubits at their flux sweet spots and activates a nonadiabatic controlled-phase gate by pulsing one qubit’s flux. It motivates stronger off-state isolation by quantifying how spectator-induced dispersive shifts produce conditional-phase errors.",
+      "solution_summary": "The device uses a nominal nearest-neighbor XY coupling strength of about 4.5 MHz. Ramsey-type experiments and process tomography quantify coherent spectator errors, which can increase when the gate accesses a noncomputational level.",
+      "quotes": [
+        {
+          "text": "current pulse to the flux line of one of the qubits",
+          "why": "Shows active data-qubit tuning during the gate.",
+          "source_location": "Device description, pp. 2–3"
+        }
+      ]
+    },
+    {
+      "paper_number": 41,
+      "paper_title": "Symplectic Geometry and Circuit Quantization",
+      "paper_url": "https://doi.org/10.1103/prxquantum.5.020309",
+      "scope": "background",
+      "evidence_level": "theoretical methods paper",
+      "source_url": "https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.5.020309",
+      "source_location": "Abstract",
+      "answer": "This study does not answer the coupling-architecture question. It gives a general Hamiltonian circuit-quantization method and does not select or benchmark an interqubit coupler for a fixed-frequency processor.",
+      "solution_summary": "The procedure uses graph theory and symplectic geometry to quantize nondissipative circuits with nonlinear components and external bias, including circuits outside the standard Lagrangian formulation.",
+      "quotes": [
+        {
+          "text": "a Hamiltonian formulation of nondissipative electrodynamic circuits",
+          "why": "Identifies the scope of the theoretical contribution.",
+          "source_location": "Abstract"
+        }
+      ]
+    }
+  ]
+}

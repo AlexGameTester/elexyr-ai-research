@@ -1,0 +1,13 @@
+[
+  {
+    "run_id": "bd0ec53cebffb260_20261213T155527",
+    "query_hash": "bd0ec53cebffb260",
+    "question": "How is tunable coupling implemented in superconducting processor architectures with fixed-frequency qubits, and how do the authors justify their choice of coupling scheme?",
+    "created_at": "2026-12-13T15:55:27Z",
+    "count": 50,
+    "status": "staged",
+    "cluster_backend": "cursor_chat",
+    "path": "literature/bd0ec53cebffb260_20261213T155527",
+    "report_markdown": "literature/bd0ec53cebffb260_20261213T155527/report.md"
+  }
+]

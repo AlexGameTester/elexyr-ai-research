@@ -1,0 +1,277 @@
+{
+  "worker_id": "w03",
+  "research_question": "How is tunable coupling implemented in superconducting processor architectures with fixed-frequency qubits, and how do the authors justify their choice of coupling scheme?",
+  "findings": [
+    {
+      "paper_number": 39,
+      "paper_title": "Trainmon: a framework for reverse engineering potentials in superconducting Qubits",
+      "paper_url": "https://arxiv.org/abs/2509.00819",
+      "scope": "background",
+      "evidence_level": "theory_full_text",
+      "source_url": "https://arxiv.org/pdf/2509.00819",
+      "source_location": "Abstract and Introduction",
+      "answer": "The study does not answer the coupling question. It synthesizes single-qubit potentials and evaluates spectra and coherence for model circuits.",
+      "solution_summary": "Parallel branches of identical Josephson junctions form a cosine-series representation used to approximate quarton and fluxonium potentials.",
+      "quotes": [
+        {
+          "text": "parallel branches of identical Josephson junctions",
+          "why": "Identifies the potential-synthesis circuit.",
+          "source_location": "Abstract"
+        }
+      ]
+    },
+    {
+      "paper_number": 9,
+      "paper_title": "Tunable coupler to fully decouple and maximally localize superconducting qubits",
+      "paper_url": "https://arxiv.org/abs/2306.17007",
+      "scope": "adjacent",
+      "evidence_level": "theory_and_simulation_full_text",
+      "source_url": "https://arxiv.org/html/2306.17007",
+      "source_location": "Sections II.1–II.3, III (Figs. 2–3), IV and V",
+      "answer": "The modeled transmons are hardware-tunable and held at set frequencies during the CZ, making the scheme an operational analogue for hardware-fixed qubits. Flux adjusts the frequency and anharmonicity of a floating C-shunt flux coupler, whose mediated path combines with a direct capacitance. The authors choose positive coupler anharmonicity at the dispersive idle point to suppress ZZ and maximize computational-state localization, and choose a coupler-only CZ pulse to keep qubit frequencies constant up to dispersive shifts and isolate spectators.",
+      "solution_summary": "The coupler idles below the qubit frequencies. Raising its frequency turns on ZZ for a conditional phase. A 40 ns lumped-element simulation gives 2.2 × 10⁻⁴ process infidelity under the paper’s trace-overlap definition, with decoherence estimated separately.",
+      "quotes": [
+        {
+          "text": "Two tunable Transmons",
+          "why": "Establishes hardware tunability.",
+          "source_location": "Fig. 2 caption"
+        },
+        {
+          "text": "keep the qubit frequencies constant",
+          "why": "States the reason for choosing the CZ scheme.",
+          "source_location": "Section IV"
+        },
+        {
+          "text": "positive anharmonicity of the coupler",
+          "why": "Identifies the feature enabling the joint idle conditions.",
+          "source_location": "Section III"
+        }
+      ]
+    },
+    {
+      "paper_number": 49,
+      "paper_title": "Fast Microwave-free State Preparation and Measurement of Superconducting Qubits",
+      "paper_url": "https://arxiv.org/abs/2609.01334",
+      "scope": "adjacent",
+      "evidence_level": "experiment_full_text",
+      "source_url": "https://arxiv.cnoctave.top/pdf/2609.01334#page=1",
+      "source_location": "Author preprint, Figs. 1–3 and accompanying text",
+      "answer": "The paper demonstrates switchable state transfer for preparation and readout and does not address entangling gates between fixed-frequency processor qubits. The authors flux-sweep a separate readout flux qubit through an engineered avoided crossing with the computational mode. They choose a large idle detuning to limit hybridization during gate operations and a large swap gap for rapid adiabatic transfer.",
+      "solution_summary": "Figure 1 shows an inductive connection and the authors also describe a capacitive option. The sweep transfers an excitation into the flux qubit and converts it to a circulating-current state. The approximately 10 ns result concerns preparation and measurement, with combined errors reported for the device distribution.",
+      "quotes": [
+        {
+          "text": "swept through an engineered swap gap",
+          "why": "Shows interaction activation by sweeping the readout flux qubit.",
+          "source_location": "Text accompanying Fig. 1D"
+        },
+        {
+          "text": "mitigating any loss from the hybridization of the modes",
+          "why": "States the rationale for large idle detuning.",
+          "source_location": "Text accompanying Fig. 1"
+        }
+      ]
+    },
+    {
+      "paper_number": 46,
+      "paper_title": "Measurement-Induced State transitions in Inductively-Shunted Transmons",
+      "paper_url": "https://arxiv.org/abs/2603.12114",
+      "scope": "background",
+      "evidence_level": "experiment_and_modeling_full_text",
+      "source_url": "https://arxiv.org/html/2603.12114",
+      "source_location": "Abstract, Section II and Fig. 1",
+      "answer": "The study does not answer the interqubit coupling question. It uses a capacitive link to a readout resonator and chooses its strength to make the dispersive shift comparable to the linewidth at the intended flux-insensitive bias.",
+      "solution_summary": "An inductive shunt eliminates offset-charge dependence and stabilizes measurement-induced state transitions in fabricated devices.",
+      "quotes": [
+        {
+          "text": "Capacitive coupling between the qubits and resonators",
+          "why": "Identifies the coupling as a readout link.",
+          "source_location": "Section II"
+        },
+        {
+          "text": "at the intended flux insensitive point",
+          "why": "Locates the design target at a qubit bias point.",
+          "source_location": "Section II"
+        }
+      ]
+    },
+    {
+      "paper_number": 31,
+      "paper_title": "Quantum error correction below the surface code threshold",
+      "paper_url": "https://doi.org/10.1038/s41586-024-08449-y",
+      "scope": "adjacent",
+      "evidence_level": "experiment_full_text",
+      "source_url": "https://arxiv.org/html/2408.13687",
+      "source_location": "Main text Sections II–III and Supplementary Sections I–II.1",
+      "answer": "The study does not answer the fixed-frequency coupling question. Willow uses CZ entangling gates and optimizes single- and two-qubit gate frequency trajectories, placing it outside the fixed-frequency hardware class. The authors link their frequency optimization to coherence and avoidance of two-level-system frequency collisions. The paper gives no comparative rationale for choosing the coupler circuit.",
+      "solution_summary": "The two Willow processors run surface-code memories using native CZ gates of 42 ns on the 105-qubit processor and 37 ns on the 72-qubit processor. The distance-7 result of 0.143% ± 0.003% is a logical error per correction cycle.",
+      "quotes": [
+        {
+          "text": "We optimize single- and two-qubit gate frequency trajectories",
+          "why": "Identifies frequency control in gate operation.",
+          "source_location": "Supplementary Section II.1"
+        },
+        {
+          "text": "entangling operations using CZ gates",
+          "why": "Identifies the experimental entangling gate.",
+          "source_location": "Supplementary Section I"
+        }
+      ]
+    },
+    {
+      "paper_number": 33,
+      "paper_title": "Optimizing frequency allocation for superconducting quantum processors with frequency-tunable qubits",
+      "paper_url": "https://doi.org/10.1007/s11433-024-2527-3",
+      "scope": "adjacent",
+      "evidence_level": "theory_and_experiment_abstract",
+      "source_url": "https://link.springer.com/article/10.1007/s11433-024-2527-3",
+      "source_location": "Publisher abstract",
+      "answer": "The hardware has frequency-tunable transmons and tunable couplers, so the study does not answer the fixed-frequency coupling question. The available primary abstract motivates an operating-frequency allocation algorithm balancing coherence and control crosstalk. It gives no circuit details or rationale for selecting the coupler.",
+      "solution_summary": "An open-loop numerical procedure selects weights for a frequency-allocation objective. The approximately 99.9% result on the nine-qubit chip is measured single-qubit fidelity.",
+      "quotes": [
+        {
+          "text": "frequency-tunable transmon qubits with tunable couplers",
+          "why": "Establishes both kinds of hardware tunability.",
+          "source_location": "Abstract"
+        },
+        {
+          "text": "approximately 99.9% single-qubit fidelity",
+          "why": "Identifies the scope of the measured fidelity.",
+          "source_location": "Abstract"
+        }
+      ]
+    },
+    {
+      "paper_number": 22,
+      "paper_title": "Origin and control of ZZ couplings in superconducting qubits",
+      "paper_url": "https://arxiv.org/abs/2408.15402",
+      "scope": "direct",
+      "evidence_level": "theory_and_numerical_analysis_full_text",
+      "source_url": "https://arxiv.org/html/2408.15402",
+      "source_location": "Abstract and Sections I, III.1 (Fig. 1), V and VII",
+      "answer": "Two hardware-fixed transmons are linked by direct capacitance and by a capacitively connected transmon coupler. External flux through the coupler SQUID changes its Josephson energy and frequency, tuning the combined effective ZZ interaction. The authors choose this common experimental configuration as a case study and predict nearby weak- and strong-ZZ regions for idling and potential adiabatic controlled-phase gates.",
+      "solution_summary": "Diagrammatic perturbation theory and numerical state assignment identify three types of low-ZZ regions and nearby strong-ZZ regions in the modeled circuit.",
+      "quotes": [
+        {
+          "text": "two fixed-frequency transmon qubits and a flux-tunable transmon coupler",
+          "why": "Identifies fixed hardware frequencies and a separate control element.",
+          "source_location": "Section I"
+        },
+        {
+          "text": "most common architecture in experiments",
+          "why": "States why this configuration was selected for analysis.",
+          "source_location": "Section III"
+        }
+      ]
+    },
+    {
+      "paper_number": 23,
+      "paper_title": "Complementing the transmon by integrating a geometric shunt inductor",
+      "paper_url": "https://arxiv.org/abs/2410.10416",
+      "scope": "adjacent",
+      "evidence_level": "experiment_and_modeling_full_text",
+      "source_url": "https://arxiv.org/html/2410.10416",
+      "source_location": "Abstract, main text and Figs. 3–4",
+      "answer": "The measured pair consists of a tunable gradiometric transmon and a flux-tunable inductively shunted transmon (IST) linked by a fixed capacitor. The authors tune the IST bias to suppress static ZZ with opposite-sign anharmonicities, and separately hold it at another bias while an RF tone drives first-order sideband interactions through its cubic nonlinearity. The authors cite fabrication simplicity, low coherent error and a range of available gates as reasons to use the IST.",
+      "solution_summary": "Conditional Ramsey bounds static ZZ below 5 kHz at the suppression point. At a different off-sweet-spot bias, an RF sideband pulse and an active ZZ cancellation tone implement a 75 ns CZ. Interleaved randomized benchmarking gives 95.8% ± 1.3% fidelity, mainly limited by IST coherence at that bias.",
+      "quotes": [
+        {
+          "text": "tunable gradiometric transmon coupled to an IST via capacitive arms",
+          "why": "Establishes companion qubit tunability and link topology.",
+          "source_location": "Fig. 3a caption"
+        },
+        {
+          "text": "active cancellation tone",
+          "why": "Establishes separate static-ZZ cancellation for the demonstrated CZ.",
+          "source_location": "Text accompanying Fig. 4d"
+        }
+      ]
+    },
+    {
+      "paper_number": 42,
+      "paper_title": "Parameter optimization for the unimon qubit",
+      "paper_url": "https://doi.org/10.1103/7yvd-z6hk",
+      "scope": "background",
+      "evidence_level": "theory_full_text",
+      "source_url": "https://acris.aalto.fi/ws/portalfiles/portal/195997304/Parameter_optimization_for_the_unimon_qubit.pdf#page=2",
+      "source_location": "Published abstract and single-qubit fidelity analysis",
+      "answer": "The study does not answer the interqubit coupling question. It optimizes the isolated unimon Hamiltonian at a half-flux-quantum bias for single-qubit performance.",
+      "solution_summary": "Analytical approximations and numerical modeling project single-qubit gate fidelity above 99.99% for an optimized design under the stated noise assumptions.",
+      "quotes": [
+        {
+          "text": "theoretically explore the single-qubit gate fidelity",
+          "why": "Identifies both scope and kind of evidence.",
+          "source_location": "Abstract"
+        }
+      ]
+    },
+    {
+      "paper_number": 16,
+      "paper_title": "High-Contrast Z Z Interaction Using Superconducting Qubits with Opposite-Sign Anharmonicity",
+      "paper_url": "https://doi.org/10.1103/physrevlett.125.200503",
+      "scope": "adjacent",
+      "evidence_level": "theory_and_simulation_full_text",
+      "source_url": "https://arxiv.org/pdf/2002.07560",
+      "source_location": "Main text Figs. 2–4 and gate discussion, Supplemental Section V.B",
+      "answer": "The main proposal uses a fixed link between a negative-anharmonicity transmon and a positive-anharmonicity capacitively shunted flux qubit, and actively changes the transmon frequency while the other qubit stays parked. The authors choose opposite-sign anharmonicities to cancel competing ZZ contributions at idle while retaining strong conditional phase near a two-excitation resonance and allowing exchange gates with suppressed ZZ. A supplementary comparison includes an effective tunable capacitor, but the simulated gates in the main text use active qubit-frequency control.",
+      "solution_summary": "The proposed CZ acquires conditional phase through a full Rabi cycle near the two-excitation resonance. An iSWAP uses the XY interaction. The intrinsic simulated gate metric excludes decoherence. The supplemental capacitor-plus-bus model studies how coupler anharmonicity affects ZZ cancellation.",
+      "quotes": [
+        {
+          "text": "the frequency of qubit a changes",
+          "why": "Shows active computational-qubit frequency control.",
+          "source_location": "Discussion preceding Eq. (3)"
+        },
+        {
+          "text": "opposite-sign anharmonicity",
+          "why": "Identifies the chosen qubit design for high ZZ contrast.",
+          "source_location": "Abstract"
+        }
+      ]
+    },
+    {
+      "paper_number": 15,
+      "paper_title": "Inductively shunted transmon qubit with tunable transverse and longitudinal coupling",
+      "paper_url": "https://doi.org/10.1103/physrevb.96.174520",
+      "scope": "adjacent",
+      "evidence_level": "analytical_and_numerical_proposal_full_text",
+      "source_url": "https://juser.fz-juelich.de/record/842895/files/PhysRevB.96.174520.pdf?subformat=pdfa#page=1",
+      "source_location": "Published paper, Introduction, Section II and Fig. 14",
+      "answer": "The proposal uses flux through Josephson coupling loops to select transverse or longitudinal coupling between an inductively shunted transmon and its embedded resonator. The authors emphasize longitudinal readout and strictly local scalable interactions, and propose joining two modules through capacitively coupled resonators. The modeled qubit frequency also depends on flux, and the paper does not establish a fixed-frequency interqubit gate mechanism.",
+      "solution_summary": "In the symmetric design the capacitive and linear-inductive coupling contributions cancel. External flux selects which parity of the Josephson coupling dominates. The circuit and two-module extension are proposals backed by circuit calculations.",
+      "quotes": [
+        {
+          "text": "moderate changes in the qubit frequency",
+          "why": "Shows that changing coupling can change the qubit frequency.",
+          "source_location": "Introduction"
+        },
+        {
+          "text": "capacitive coupling between the resonators",
+          "why": "Identifies the proposed connection between modules.",
+          "source_location": "Physical implementation discussion, Fig. 14d"
+        }
+      ]
+    },
+    {
+      "paper_number": 50,
+      "paper_title": "Decoherence in a superconducting quantum bit circuit",
+      "paper_url": "https://doi.org/10.1103/physrevb.72.134519",
+      "scope": "background",
+      "evidence_level": "experiment_and_theory_full_text",
+      "source_url": "https://pure.royalholloway.ac.uk/ws/files/4707315/PhysRevB.72.134519.pdf#page=1",
+      "source_location": "Published paper, Abstract and Section II.A",
+      "answer": "The study does not answer the coupling question. It characterizes decoherence in one quantronium qubit, a split Cooper-pair box with a Josephson-junction readout and charge and flux bias controls.",
+      "solution_summary": "NMR-inspired protocols probe decoherence during free and driven evolution and constrain a noise spectral-density model.",
+      "quotes": [
+        {
+          "text": "a split Cooper pair box",
+          "why": "Identifies the single-qubit circuit in the experiment.",
+          "source_location": "Section II.A"
+        },
+        {
+          "text": "that characterize decoherence",
+          "why": "Identifies the purpose of the experiments.",
+          "source_location": "Abstract"
+        }
+      ]
+    }
+  ]
+}

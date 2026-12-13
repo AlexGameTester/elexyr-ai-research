@@ -1,0 +1,264 @@
+{
+  "worker_id": "w01",
+  "judgments": [
+    {
+      "their_paper_title": "Realization of High-Fidelity CZ and Z Z -Free iSWAP Gates with a Tunable Coupler",
+      "my_paper_title": "Suppression of static ZZ interaction in an all-transmon quantum processor",
+      "similar": true,
+      "confidence": 0.97,
+      "rationale": "Both use a direct link in parallel with a flux-tunable transmon-mediated link and tune the coupler and one data qubit for iSWAP while suppressing ZZ. The experiment identifies destructive interference of direct and mediated exchange at idle. Its second qubit is actively flux-tuned, as is Q2 in the simulation."
+    },
+    {
+      "their_paper_title": "Tunable superconducting flux qubits with long coherence times",
+      "my_paper_title": "Pure kinetic inductance coupling for cQED with flux qubits",
+      "similar": false,
+      "confidence": 0.94,
+      "rationale": "Both inductively couple a flux qubit to a resonator. The tunable-flux-qubit study varies the qubit gap through an asymmetric SQUID to measure coherence. The kinetic-inductance study sets the dispersive readout interaction geometrically by canceling capacitive contributions and introducing inductive asymmetry."
+    },
+    {
+      "their_paper_title": "Surface participation and dielectric loss in superconducting qubits",
+      "my_paper_title": null,
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "The study varies transmon geometry and relates relaxation to electric-field participation at interfaces. It supplies no interaction-control mechanism to pair with a finding."
+    },
+    {
+      "their_paper_title": "Universal Fidelity Reduction of Quantum Operations from Weak Dissipation",
+      "my_paper_title": null,
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "The perturbative result quantifies fidelity loss from weak dissipation in the computational subspace. It supplies no coupling circuit or gate activation method."
+    },
+    {
+      "their_paper_title": "99.9%-fidelity in measuring a superconducting qubit",
+      "my_paper_title": "Pure kinetic inductance coupling for cQED with flux qubits",
+      "similar": false,
+      "confidence": 0.93,
+      "rationale": "Both engineer qubit–resonator readout interactions. The Josephson link uses flux bias to balance its transverse contribution against the capacitive path and retain longitudinal readout. The kinetic-inductance circuit uses geometric symmetry and inductive asymmetry to set dispersive readout coupling."
+    },
+    {
+      "their_paper_title": "Comparative study of quantum error correction strategies for the heavy-hexagonal lattice",
+      "my_paper_title": null,
+      "similar": false,
+      "confidence": 0.94,
+      "rationale": "The QEC comparison reports flux-tunable Heron couplers and describes microwave cross-resonance on older hardware-fixed devices. Its account omits the Heron circuit and the details needed to identify which physical mechanism is shared with another finding."
+    },
+    {
+      "their_paper_title": "Wiring surface loss of a superconducting transmon qubit",
+      "my_paper_title": null,
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "Shortening and widening junction leads reduces dielectric participation in the qubit wiring. This changes relaxation through a mechanism distinct from the interaction-control and readout circuits in the comparison set."
+    },
+    {
+      "their_paper_title": "Dynamical decoupling for superconducting qubits: a performance survey",
+      "my_paper_title": null,
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "The pulse sequences refocus errors to preserve quantum states on existing hardware. They supply no coupling circuit or entangling interaction to match."
+    },
+    {
+      "their_paper_title": "Fast, High-Fidelity Conditional-Phase Gate Exploiting Leakage Interference in Weakly Anharmonic Superconducting Qubits",
+      "my_paper_title": "Dynamical Sweet Spot Engineering via Two-Tone Flux Modulation of Superconducting Qubits",
+      "similar": false,
+      "confidence": 0.93,
+      "rationale": "Both activate a conditional phase by flux control of a data qubit on flux-tunable hardware. The net-zero protocol traverses the two-excitation avoided crossing twice through a passive bus to interfere leakage amplitudes. The two-tone protocol uses a modulation sideband across a static capacitive link and engineers dynamical sweet spots."
+    },
+    {
+      "their_paper_title": "Charge- and Flux-Insensitive Tunable Superconducting Qubit",
+      "my_paper_title": "Flux-insensitive qubit from a split transmon shunted with a Josephson junction",
+      "similar": true,
+      "confidence": 0.94,
+      "rationale": "Both shunt a split Josephson circuit with an additional Josephson element to engineer multiple sweet spots along a flux-tunable qubit spectrum. Flatsonium uses a junction array and the split-transmon proposal uses a single junction. The similarity concerns single-qubit noise protection, and both devices remain flux-tunable at the hardware level."
+    },
+    {
+      "their_paper_title": "Tunable Superconducting Qubits with Flux-Independent Coherence",
+      "my_paper_title": "Flux-insensitive qubit from a split transmon shunted with a Josephson junction",
+      "similar": false,
+      "confidence": 0.94,
+      "rationale": "Both engineer flux-tunable qubit spectra to reduce flux-noise dephasing. The limited-tunability transmon reduces the frequency slope with junction asymmetry over a band. The shunted split transmon uses a third junction to create additional stationary points."
+    },
+    {
+      "their_paper_title": "High-fidelity two-qubit gates with transmon qubits using bipolar flux pulses and tunable couplers",
+      "my_paper_title": "High-precision pulse calibration of tunable couplers for high-fidelity two-qubit gates in superconducting quantum processors",
+      "similar": true,
+      "confidence": 0.89,
+      "rationale": "Both use separate fast flux pulses on a SQUID transmon coupler and a data qubit for a controlled-phase protocol, with the coupler setting the active interaction window. The bipolar protocol splits that window between qubit pulse lobes, while the calibration study measures and corrects distortion on the coupler line. Both use flux-tunable data hardware."
+    },
+    {
+      "their_paper_title": "Flux control of superconducting qubits at dynamical sweet spots",
+      "my_paper_title": "Dynamical Sweet Spot Engineering via Two-Tone Flux Modulation of Superconducting Qubits",
+      "similar": true,
+      "confidence": 0.98,
+      "rationale": "Both use two-tone flux modulation of one data transmon to reach a parametric gate resonance across a static capacitive link at a dynamical sweet spot. The proposal pairs a hardware-fixed transmon with a tunable one, while both qubit classes in the experiment have flux-tunable hardware."
+    },
+    {
+      "their_paper_title": "Trainmon: a framework for reverse engineering potentials in superconducting Qubits",
+      "my_paper_title": null,
+      "similar": false,
+      "confidence": 0.98,
+      "rationale": "Parallel Josephson branches synthesize target single-qubit potentials as a cosine series. This is a general potential-design procedure without an interaction-control mechanism or a specific match to the shunted split-transmon sweet-spot design."
+    },
+    {
+      "their_paper_title": "Tunable coupler to fully decouple and maximally localize superconducting qubits",
+      "my_paper_title": "High-precision pulse calibration of tunable couplers for high-fidelity two-qubit gates in superconducting quantum processors",
+      "similar": true,
+      "confidence": 0.89,
+      "rationale": "Both activate ZZ for CZ with a flux pulse applied to the coupler alone while the flux-tunable data qubits remain at selected biases. The modeled floating C-shunt flux coupler uses positive anharmonicity at idle to suppress ZZ and localize the states. The pulse-calibration experiment uses qubit–coupler hybridization to measure flux-line distortion."
+    },
+    {
+      "their_paper_title": "Fast Microwave-free State Preparation and Measurement of Superconducting Qubits",
+      "my_paper_title": "Precision frequency tuning of tunable transmon qubits using alternating-bias assisted annealing",
+      "similar": false,
+      "confidence": 0.89,
+      "rationale": "Both use flux control of a qubit to enable excitation transfer through resonance. The readout protocol sweeps a separate detector qubit adiabatically through a swap gap for state mapping. The processor study modulates a data qubit to implement a resonant iSWAP within a tunable-coupler architecture."
+    },
+    {
+      "their_paper_title": "Measurement-Induced State transitions in Inductively-Shunted Transmons",
+      "my_paper_title": "Pure kinetic inductance coupling for cQED with flux qubits",
+      "similar": false,
+      "confidence": 0.95,
+      "rationale": "Both choose the strength of a dispersive qubit–resonator interaction. The inductively shunted transmon uses a capacitive link sized against the readout linewidth, while the flux-qubit circuit cancels capacitive contributions and sets coupling through kinetic inductance."
+    },
+    {
+      "their_paper_title": "Quantum error correction below the surface code threshold",
+      "my_paper_title": null,
+      "similar": false,
+      "confidence": 0.96,
+      "rationale": "The Willow finding reports CZ and optimized data-qubit frequency trajectories. It gives too little detail about the coupler circuit and gate activation to identify a specific shared mechanism. The trajectories establish operation outside the hardware-fixed scope."
+    },
+    {
+      "their_paper_title": "Optimizing frequency allocation for superconducting quantum processors with frequency-tunable qubits",
+      "my_paper_title": "Precision frequency tuning of tunable transmon qubits using alternating-bias assisted annealing",
+      "similar": false,
+      "confidence": 0.94,
+      "rationale": "Both address frequency placement on processors with flux-tunable data transmons and tunable couplers. The allocation algorithm selects operating frequencies to balance coherence and crosstalk. The annealing study physically trims junctions to set maximum frequencies before operating the processor."
+    },
+    {
+      "their_paper_title": "Origin and control of ZZ couplings in superconducting qubits",
+      "my_paper_title": "Suppression of static ZZ interaction in an all-transmon quantum processor",
+      "similar": true,
+      "confidence": 0.98,
+      "rationale": "Both model direct capacitance in parallel with a flux-tunable transmon path and vary the coupler frequency to find low-ZZ operating regions. The ZZ-control study treats two hardware-fixed data transmons, while the static-ZZ study varies Q2 along with the coupler in its iSWAP example."
+    },
+    {
+      "their_paper_title": "Complementing the transmon by integrating a geometric shunt inductor",
+      "my_paper_title": "Dynamical Sweet Spot Engineering via Two-Tone Flux Modulation of Superconducting Qubits",
+      "similar": false,
+      "confidence": 0.88,
+      "rationale": "Both use a fixed capacitive link and drive sideband interactions in flux-tunable hardware. The inductively shunted transmon uses cubic nonlinearity for first-order RF sidebands and adds an active ZZ cancellation tone for CZ. The two-tone scheme shapes the flux modulation to create dynamical sweet spots and select sideband resonances."
+    },
+    {
+      "their_paper_title": "Parameter optimization for the unimon qubit",
+      "my_paper_title": null,
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "The optimization targets the isolated unimon Hamiltonian and single-qubit gate fidelity at half flux. It supplies no coupling mechanism, and operating at a sweet spot alone does not establish a circuit match."
+    },
+    {
+      "their_paper_title": "High-Contrast Z Z Interaction Using Superconducting Qubits with Opposite-Sign Anharmonicity",
+      "my_paper_title": "Suppression of static ZZ interaction in an all-transmon quantum processor",
+      "similar": false,
+      "confidence": 0.94,
+      "rationale": "Both seek finite XY coupling strength with low ZZ by balancing virtual contributions. The hybrid pair uses opposite-sign data-qubit anharmonicities across a fixed link and tunes a data qubit during the gate. The all-transmon study varies a dedicated transmon coupler in parallel with a direct link and also tunes Q2 for iSWAP."
+    },
+    {
+      "their_paper_title": "Inductively shunted transmon qubit with tunable transverse and longitudinal coupling",
+      "my_paper_title": "Pure kinetic inductance coupling for cQED with flux qubits",
+      "similar": false,
+      "confidence": 0.94,
+      "rationale": "Both use symmetry to cancel capacitive contributions in a qubit–resonator circuit. The inductively shunted transmon selects the interaction parity with flux through Josephson loops, while the kinetic-inductance circuit sets a dispersive interaction through geometric inductive asymmetry."
+    },
+    {
+      "their_paper_title": "Decoherence in a superconducting quantum bit circuit",
+      "my_paper_title": null,
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "The study uses free and driven evolution to characterize noise and decoherence in one quantronium. Its split junction and readout circuit do not supply a shared interaction or sweet-spot engineering mechanism."
+    },
+    {
+      "their_paper_title": "ZZ Freedom in Two-Qubit Gates",
+      "my_paper_title": "Suppression of static ZZ interaction in an all-transmon quantum processor",
+      "similar": false,
+      "confidence": 0.94,
+      "rationale": "Both seek low ZZ at finite XY coupling strength. The gate proposal cancels static ZZ with a cross-resonance-induced term and obtains a static zero in the hybrid pair through opposite-sign anharmonicities. The all-transmon study tunes an intermediate transmon to change the virtual-transition contributions."
+    },
+    {
+      "their_paper_title": "Double-Transmon Coupler: Fast Two-Qubit Gate with No Residual Coupling for Highly Detuned Superconducting Qubits",
+      "my_paper_title": "High-performance multiqubit system with double-transmon couplers: Toward scalable superconducting quantum computers",
+      "similar": true,
+      "confidence": 0.99,
+      "rationale": "Both use two coupler transmons joined through a shared Josephson loop with an added junction. A flux bias suppresses idle ZZ between highly detuned hardware-fixed data transmons, and a coupler-loop pulse activates ZZ for CZ. The multiqubit study extends the same mechanism to neighboring couplers."
+    },
+    {
+      "their_paper_title": "Quantum supremacy using a programmable superconducting processor",
+      "my_paper_title": "Suppression of static ZZ interaction in an all-transmon quantum processor",
+      "similar": true,
+      "confidence": 0.9,
+      "rationale": "Both use a direct path plus a virtual path through a flux-tunable transmon and vary the coupler and data-qubit frequency for exchange gates. Sycamore emphasizes cancellation of idle XY coupling strength, while the all-transmon simulation targets low ZZ with useful XY coupling strength. Both gate protocols involve active data-qubit frequency control."
+    },
+    {
+      "their_paper_title": "Fast Quantum Nondemolition Readout by Parametric Modulation of Longitudinal Qubit-Oscillator Interaction",
+      "my_paper_title": "Quantum non-demolition measurement of a superconducting two-level system",
+      "similar": false,
+      "confidence": 0.98,
+      "rationale": "Both address quantum nondemolition readout through a resonator. The parametric scheme modulates longitudinal coupling at the resonator frequency to create a state-dependent displacement. The flux-qubit experiment uses mutual inductance and measures the hysteretic response of a nonlinear SQUID resonator."
+    },
+    {
+      "their_paper_title": "Measurement-induced state transitions across the fluxonium qubit landscape",
+      "my_paper_title": "Pure kinetic inductance coupling for cQED with flux qubits",
+      "similar": false,
+      "confidence": 0.94,
+      "rationale": "Both consider the relationship between qubit–resonator coupling and dispersive shift. The fluxonium study models readout-induced multiphoton transitions across qubit designs. The flux-qubit study engineers the interaction through a symmetric circuit and a kinetic-inductance asymmetry."
+    },
+    {
+      "their_paper_title": "Long-distance transmon coupler with CZ gate fidelity above $99.8\\%$",
+      "my_paper_title": "High-precision pulse calibration of tunable couplers for high-fidelity two-qubit gates in superconducting quantum processors",
+      "similar": true,
+      "confidence": 0.94,
+      "rationale": "Both demonstrate CZ by pulsing a separate transmon coupler to activate a conditional phase while flux-tunable data qubits stay at DC biases in the coupler-only protocol. The long-distance device implements its capacitive paths through waveguide extenders and uses a diabatic pulse, while the calibration study reports a coupler-only adiabatic CZ."
+    },
+    {
+      "their_paper_title": "Experimental Realization of a Protected Superconducting Circuit Derived from the 0 – π Qubit",
+      "my_paper_title": null,
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "The experiment uses a Raman transition through a higher-lying level to control one protected soft 0–π qubit. It supplies no coupler and no specific mechanism shared with the single-qubit protection proposals in the comparison set."
+    },
+    {
+      "their_paper_title": "Realization of High-Fidelity CZ Gate Based on a Double-Transmon Coupler",
+      "my_paper_title": "High-performance multiqubit system with double-transmon couplers: Toward scalable superconducting quantum computers",
+      "similar": true,
+      "confidence": 0.99,
+      "rationale": "Both use the shared Josephson loop of a double-transmon coupler to suppress idle ZZ and activate it with a flux pulse for CZ between detuned hardware-fixed data transmons. Li et al. implement a single link experimentally, while the multiqubit study models two links and their residual interactions."
+    },
+    {
+      "their_paper_title": "Circuit design implementing longitudinal coupling: A scalable scheme for superconducting qubits",
+      "my_paper_title": "Topological States in Qubit Arrays Induced by Density-Dependent Coupling",
+      "similar": false,
+      "confidence": 0.96,
+      "rationale": "Both place resonators between or alongside qubits in an array. The longitudinal grid uses always-on qubit–resonator and resonator–resonator links with microwave sidebands for a phase gate. The density-dependent array uses detuned resonators to engineer static occupation-dependent hopping."
+    },
+    {
+      "their_paper_title": "Demonstrating a Continuous Set of Two-qubit Gates for Near-term Quantum Algorithms",
+      "my_paper_title": "Qubit Architecture with High Coherence and Fast Tunable Coupling",
+      "similar": true,
+      "confidence": 0.98,
+      "rationale": "Both use the gmon's independent flux control of the inductive link to vary XY coupling strength and reach an off point. The continuous-gate experiment also pulses the data qubits to control detuning. The gmon architecture uses flux-tunable Xmons even when compensation holds them at selected frequencies."
+    },
+    {
+      "their_paper_title": "Benchmarking Coherent Errors in Controlled-Phase Gates due to Spectator Qubits",
+      "my_paper_title": "Dynamical Sweet Spot Engineering via Two-Tone Flux Modulation of Superconducting Qubits",
+      "similar": false,
+      "confidence": 0.93,
+      "rationale": "Both activate conditional phase through flux control of a data qubit. The spectator study uses a nonadiabatic excursion from the data-qubit sweet spot and measures dispersive spectator errors. The two-tone study activates a modulation sideband across a static capacitive link and selects dynamical sweet spots."
+    },
+    {
+      "their_paper_title": "Symplectic Geometry and Circuit Quantization",
+      "my_paper_title": "On \"Consistent Quantization of Nearly Singular Superconducting Circuits\"",
+      "similar": false,
+      "confidence": 0.95,
+      "rationale": "Both concern superconducting-circuit quantization. The symplectic paper constructs a general graph-based Hamiltonian formulation, while the comment examines variable reduction, parasitics and the role of Kirchhoff's laws in the nearly singular limit. Neither identifies a coupling mechanism for a processor."
+    }
+  ]
+}
